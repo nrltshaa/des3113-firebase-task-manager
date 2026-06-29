@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "38472773263",
+    "project_id": "task-manager-lab-cb59d",
+    "storage_bucket": "task-manager-lab-cb59d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38472773263:android:77762a09677a3db2dccafa",
+        "android_client_info": {
+          "package_name": "com.example.my_task_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAGYHCpC7VDn5AQc6e2qFSvKTJpsNi32Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38472773263:android:452ad7bc7ba78bf4dccafa",
+        "android_client_info": {
+          "package_name": "com.nurulatasha.taskmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAGYHCpC7VDn5AQc6e2qFSvKTJpsNi32Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
